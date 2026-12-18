@@ -2,6 +2,23 @@ apiVersion: v1
 entries:
   cinny:
   - apiVersion: v2
+    appVersion: v5.0.3
+    created: "2026-12-18T15:31:55.17415596Z"
+    description: A Helm chart for the Cinny Matrix Client
+    digest: ffa99398b635bb90e3b5054c423e58994e8dbdf459de643f0a348f26caf44265
+    home: https://cinny.in/
+    icon: https://cinny.in/assets/cinny.svg
+    keywords:
+    - cinny
+    - matrix
+    name: cinny
+    sources:
+    - https://github.com/cinnyapp/cinny
+    type: application
+    urls:
+    - https://github.com/Thumbscrew/k8s-charts/releases/download/cinny-4.0.2/cinny-4.0.2.tgz
+    version: 4.0.2
+  - apiVersion: v2
     appVersion: v5.0.2
     created: "2026-12-09T21:18:29.86086539Z"
     description: A Helm chart for the Cinny Matrix Client
@@ -2941,4 +2958,4 @@ entries:
     urls:
     - https://github.com/Thumbscrew/k8s-charts/releases/download/unifi-controller-0.1.0/unifi-controller-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-09T21:21:44.111304319Z"
+generated: "2026-12-18T15:31:55.174621133Z"
