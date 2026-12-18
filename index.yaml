@@ -2153,6 +2153,26 @@ entries:
     version: 0.1.0
   pgadmin:
   - apiVersion: v2
+    appVersion: "9.20"
+    created: "2026-12-18T15:52:28.776654139Z"
+    description: A Helm chart for pgAdmin, the open source PostgreSQL administration
+      tool.
+    digest: c9b2e6b0c3ee635b28845d8fa50eaaf2a68b15cef20b0ea2585eb94e269c24fd
+    home: https://www.pgadmin.org/
+    keywords:
+    - pgadmin
+    - postgres
+    - postgresql
+    - database
+    - administration
+    name: pgadmin
+    sources:
+    - https://github.com/pgadmin-org/pgadmin4
+    type: application
+    urls:
+    - https://github.com/Thumbscrew/k8s-charts/releases/download/pgadmin-3.2.0/pgadmin-3.2.0.tgz
+    version: 3.2.0
+  - apiVersion: v2
     appVersion: "9.17"
     created: "2026-10-07T16:26:14.039037322Z"
     description: A Helm chart for pgAdmin, the open source PostgreSQL administration
@@ -2958,4 +2978,4 @@ entries:
     urls:
     - https://github.com/Thumbscrew/k8s-charts/releases/download/unifi-controller-0.1.0/unifi-controller-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-18T15:31:55.174621133Z"
+generated: "2026-12-18T15:52:28.776965204Z"
